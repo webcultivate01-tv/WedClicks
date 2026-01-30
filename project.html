@@ -41,7 +41,7 @@
 
 
     <!-- Navbar Start -->
-<nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+<nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5" data-wow-delay="0.1s" style="z-index: 9999; opacity: 1 !important; visibility: visible !important;">
     <!-- Brand on the left -->
     <a href="index.html" class="navbar-brand">
         <h1 class="text-primary m-0">WedClicks</h1>
@@ -55,10 +55,10 @@
     <!-- Navbar items on the right -->
     <div class="collapse navbar-collapse justify-content-end" id="navbarCollapse">
         <div class="navbar-nav">
-            <a href="index.html" class="nav-item nav-link active">Home</a>
+            <a href="index.html" class="nav-item nav-link">Home</a>
             <a href="about.html" class="nav-item nav-link">About</a>
             <a href="service.html" class="nav-item nav-link">Services</a>
-            <a href="project.html" class="nav-item nav-link">Gallery</a>
+            <a href="project.html" class="nav-item nav-link active">Gallery</a>
             <a href="contact.html" class="nav-item nav-link">Contact</a>
         </div>
     </div>
@@ -66,38 +66,205 @@
     <!-- Navbar End -->
 
 
-    <!-- Header Start -->
-<div class="container-fluid hero-header bg-light py-5 mb-5">
-    <div class="container py-5">
-        <div class="row g-5 align-items-center">
-            
-            <!-- Left Text Only -->
-            <div class="col-lg-6">
-                <h1 class="display-4 mb-3 animated slideInDown">Our Projects</h1>
-                <p class="lead animated slideInDown">
-                    Explore our recent photography projects capturing unforgettable moments for our clients.
-                </p>
-                <a href="#" class="btn btn-primary mt-3">View Projects</a>
+    <!-- Hero Slider Start -->
+    <div class="position-relative overflow-hidden" style="width: 100vw; margin-left: calc(-50vw + 50%);">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
             </div>
-
-            <!-- Right Images -->
-            <div class="col-lg-6 animated fadeIn">
-                <div class="row g-3">
-                    <div class="col-6 text-end">
-                        <img class="img-fluid bg-white p-3 w-100" src="img/hero1.webp" alt="Project 1">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-slide position-relative" style="background-image: url('img/project1.webp'); background-size: cover; background-position: center; height: 70vh; width: 100%;">
+                        <div class="position-absolute w-100 h-100" style="background: rgba(0,0,0,0.4);"></div>
+                        <div class="container position-relative h-100 d-flex align-items-center" style="z-index: 2;">
+                            <div class="row w-100">
+                                <div class="col-lg-8">
+                                    <h1 class="display-4 text-white mb-3 animated slideInDown">Wedding Photography</h1>
+                                    <p class="fs-5 text-white-50 mb-4 animated slideInDown">Capturing beautiful moments of love and celebration</p>
+                                    <a href="wedding-photography.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill">View Gallery</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="col-6">
-                        <img class="img-fluid bg-white p-3 w-100" src="img/hero4.webp" alt="Project 2">
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide position-relative" style="background-image: url('img/project3.webp'); background-size: cover; background-position: center; height: 70vh; width: 100%;">
+                        <div class="position-absolute w-100 h-100" style="background: rgba(0,0,0,0.4);"></div>
+                        <div class="container position-relative h-100 d-flex align-items-center" style="z-index: 2;">
+                            <div class="row w-100">
+                                <div class="col-lg-8">
+                                    <h1 class="display-4 text-white mb-3 animated slideInDown">Portrait Photography</h1>
+                                    <p class="fs-5 text-white-50 mb-4 animated slideInDown">Professional headshots and personal portraits</p>
+                                    <a href="portrait-photography.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill">View Gallery</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide position-relative" style="background-image: url('img/project5.webp'); background-size: cover; background-position: center; height: 70vh; width: 100%;">
+                        <div class="position-absolute w-100 h-100" style="background: rgba(0,0,0,0.4);"></div>
+                        <div class="container position-relative h-100 d-flex align-items-center" style="z-index: 2;">
+                            <div class="row w-100">
+                                <div class="col-lg-8">
+                                    <h1 class="display-4 text-white mb-3 animated slideInDown">Pre-Wedding Shoots</h1>
+                                    <p class="fs-5 text-white-50 mb-4 animated slideInDown">Romantic couple sessions in beautiful locations</p>
+                                    <a href="pre-wedding-shoots.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill">View Gallery</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
         </div>
     </div>
-</div>
+    <!-- Hero Slider End -->
 
-    <!-- Header End -->
 
+    <!-- Gallery Categories Start -->
+    <div class="container-fluid py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <div class="d-inline-flex align-items-center bg-white rounded-pill px-4 py-2 mb-3 shadow-sm">
+                    <i class="fas fa-images text-primary me-2"></i>
+                    <span class="text-primary text-uppercase fw-bold small">View Gallery</span>
+                </div>
+                <h1 class="display-5 fw-bold mb-4">Browse Our <span class="text-primary">Photography</span> Categories</h1>
+                <p class="text-muted">Explore our specialized photography galleries by category.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Wedding Photography Gallery -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="gallery-category-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <img src="img/project1.webp" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Wedding Photography">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-heart text-primary fs-4 me-3"></i>
+                                <h4 class="mb-0">Wedding Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Beautiful moments of love and celebration captured with artistic vision.</p>
+                            <a href="wedding-photography.html" class="btn btn-primary btn-lg w-100 rounded-pill">
+                                <i class="fas fa-eye me-2"></i>View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portrait Photography Gallery -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="gallery-category-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <img src="img/project3.webp" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Portrait Photography">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-user text-primary fs-4 me-3"></i>
+                                <h4 class="mb-0">Portrait Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Professional headshots and personal portraits that capture your essence.</p>
+                            <a href="portrait-photography.html" class="btn btn-primary btn-lg w-100 rounded-pill">
+                                <i class="fas fa-eye me-2"></i>View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pre-Wedding Shoots Gallery -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="gallery-category-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <img src="img/project5.webp" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Pre-Wedding Photography">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-rings-wedding text-primary fs-4 me-3"></i>
+                                <h4 class="mb-0">Pre-Wedding Shoots</h4>
+                            </div>
+                            <p class="text-muted mb-4">Romantic couple sessions in beautiful locations before the big day.</p>
+                            <a href="pre-wedding-shoots.html" class="btn btn-primary btn-lg w-100 rounded-pill">
+                                <i class="fas fa-eye me-2"></i>View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maternity & Newborn Gallery -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="gallery-category-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <img src="img/project6.webp" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Maternity Photography">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-baby text-primary fs-4 me-3"></i>
+                                <h4 class="mb-0">Maternity & Newborn</h4>
+                            </div>
+                            <p class="text-muted mb-4">Celebrating the miracle of life with tender and beautiful sessions.</p>
+                            <a href="maternity-newborn.html" class="btn btn-primary btn-lg w-100 rounded-pill">
+                                <i class="fas fa-eye me-2"></i>View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Photography Gallery -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="gallery-category-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <img src="img/project7.webp" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Event Photography">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-calendar-alt text-primary fs-4 me-3"></i>
+                                <h4 class="mb-0">Event Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Corporate events and celebrations captured professionally.</p>
+                            <a href="event-photography.html" class="btn btn-primary btn-lg w-100 rounded-pill">
+                                <i class="fas fa-eye me-2"></i>View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fashion Photography Gallery -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
+                    <div class="gallery-category-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <img src="img/project8.webp" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Fashion Photography">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.1) 100%);"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-tshirt text-primary fs-4 me-3"></i>
+                                <h4 class="mb-0">Fashion Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">High-fashion shoots and modeling portfolios with creative vision.</p>
+                            <a href="fashion-photography.html" class="btn btn-primary btn-lg w-100 rounded-pill">
+                                <i class="fas fa-eye me-2"></i>View Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Gallery Categories End -->
 
     <!-- Project Start -->
     <div class="container-xxl py-5">
@@ -191,6 +358,113 @@
         </div>
     </div>
     <!-- Project End -->
+
+    <!-- YouTube Videos Start -->
+    <div class="container-fluid py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <div class="d-inline-flex align-items-center bg-white rounded-pill px-4 py-2 mb-3 shadow-sm">
+                    <i class="fab fa-youtube text-primary me-2"></i>
+                    <span class="text-primary text-uppercase fw-bold small">Video Gallery</span>
+                </div>
+                <h1 class="display-5 fw-bold mb-4">Watch Our <span class="text-primary">Photography</span> Stories</h1>
+                <p class="text-muted">Experience our work through cinematic wedding films and behind-the-scenes moments.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Video 1 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="video-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Wedding Highlights" allowfullscreen class="rounded-top-4"></iframe>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h5 class="mb-2">Wedding Highlights</h5>
+                            <p class="text-muted mb-0">Beautiful moments from a dreamy wedding celebration</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="video-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Pre-Wedding Story" allowfullscreen class="rounded-top-4"></iframe>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h5 class="mb-2">Pre-Wedding Story</h5>
+                            <p class="text-muted mb-0">Romantic pre-wedding shoot in scenic locations</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="video-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Behind The Scenes" allowfullscreen class="rounded-top-4"></iframe>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h5 class="mb-2">Behind The Scenes</h5>
+                            <p class="text-muted mb-0">See how we capture those perfect moments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="video-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Portrait Session" allowfullscreen class="rounded-top-4"></iframe>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h5 class="mb-2">Portrait Session</h5>
+                            <p class="text-muted mb-0">Professional portrait photography in action</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 5 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="video-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Event Coverage" allowfullscreen class="rounded-top-4"></iframe>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h5 class="mb-2">Event Coverage</h5>
+                            <p class="text-muted mb-0">Complete event photography and videography</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video 6 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
+                    <div class="video-card bg-white rounded-4 shadow-lg overflow-hidden h-100">
+                        <div class="position-relative">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Client Testimonials" allowfullscreen class="rounded-top-4"></iframe>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <h5 class="mb-2">Client Testimonials</h5>
+                            <p class="text-muted mb-0">Hear what our happy clients have to say</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- YouTube Videos End -->
 
 
     <!-- Footer Start -->

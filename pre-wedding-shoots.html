@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pre-Wedding Shoots - WedClicks</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="img/logo.png" rel="icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5"
+      style="
+        z-index: 9999;
+        opacity: 1 !important;
+        visibility: visible !important;
+      "
+    >
+      <a href="index.html" class="navbar-brand">
+        <h1 class="text-primary m-0">WedClicks</h1>
+      </a>
+      <button
+        type="button"
+        class="navbar-toggler"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarCollapse"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div
+        class="collapse navbar-collapse justify-content-end"
+        id="navbarCollapse"
+      >
+        <div class="navbar-nav">
+          <a href="index.html" class="nav-item nav-link">Home</a>
+          <a href="about.html" class="nav-item nav-link">About</a>
+          <a href="service.html" class="nav-item nav-link">Services</a>
+          <a href="project.html" class="nav-item nav-link">Gallery</a>
+          <a href="contact.html" class="nav-item nav-link">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      class="position-relative overflow-hidden"
+      style="width: 100vw; margin-left: calc(-50vw + 50%)"
+    >
+      <div
+        class="hero-slide position-relative"
+        style="
+          background-image: url(&quot;img/hero1.webp&quot;);
+          background-size: cover;
+          background-position: center;
+          height: 70vh;
+          width: 100%;
+        "
+      >
+        <div
+          class="position-absolute w-100 h-100"
+          style="
+            background: linear-gradient(
+              135deg,
+              rgba(0, 0, 0, 0.7) 0%,
+              rgba(0, 0, 0, 0.4) 100%
+            );
+          "
+        ></div>
+        <div
+          class="container position-relative h-100 d-flex align-items-center"
+          style="z-index: 2"
+        >
+          <div class="row w-100 justify-content-center text-center">
+            <div class="col-lg-8">
+              <div
+                class="d-inline-flex align-items-center bg-white bg-opacity-10 rounded-pill px-4 py-2 mb-4"
+              >
+                <i class="fas fa-camera text-white me-2"></i>
+                <span class="text-black text-uppercase fw-bold small"
+                  >Pre-Wedding Shoots</span
+                >
+              </div>
+              <h1 class="display-3 text-white mb-4 animated slideInDown">
+                Your <span style="color: #ff6b35">Love Story</span> Begins
+              </h1>
+              <p class="fs-5 text-white mb-4 animated slideInDown">
+                Romantic couple sessions in beautiful locations before your big
+                day.
+              </p>
+              <a
+                href="#gallery"
+                class="btn btn-primary btn-lg px-5 py-3 rounded-pill"
+              >
+                <i class="fas fa-arrow-down me-2"></i>View Gallery
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-xxl py-5" id="gallery">
+      <div class="container">
+        <div
+          class="text-center mx-auto mb-5 wow fadeInUp"
+          data-wow-delay="0.1s"
+          style="max-width: 600px"
+        >
+          <div
+            class="d-inline-flex align-items-center bg-light rounded-pill px-4 py-2 mb-3"
+          >
+            <i class="fas fa-camera text-primary me-2"></i>
+            <span class="text-primary text-uppercase fw-bold small"
+              >Our Work</span
+            >
+          </div>
+          <h2 class="display-5 fw-bold mb-4">
+            Pre-Wedding <span class="text-primary">Photography</span> Gallery
+          </h2>
+          <p class="text-muted">
+            Capturing the excitement and romance before your wedding day with
+            beautiful couple sessions.
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+            <div
+              class="gallery-item position-relative overflow-hidden rounded-4 shadow-lg"
+            >
+              <img
+                class="img-fluid w-100"
+                src="img/hero1.webp"
+                alt="Pre-Wedding Photo"
+                style="
+                  height: 300px;
+                  object-fit: cover;
+                  cursor: pointer;
+                  transition: transform 0.3s ease;
+                "
+                data-bs-toggle="modal"
+                data-bs-target="#imageModal"
+                data-image="img/hero1.webp"
+              />
+              <div
+                class="gallery-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+                style="
+                  background: rgba(0, 0, 0, 0.5);
+                  opacity: 0;
+                  transition: all 0.3s ease;
+                "
+              >
+                <i
+                  class="fas fa-search-plus text-white"
+                  style="font-size: 2rem"
+                ></i>
+              </div>
+            </div>
+          </div>
+          <!-- Image 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imageModal"
+              data-image="img/hero1.webp"
+            >
+              <img
+                src="img/hero1.webp"
+                class="img-fluid w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+
+          <!-- Image 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imageModal"
+              data-image="img/hero2.webp"
+            >
+              <img
+                src="img/hero2.webp"
+                class="img-fluid w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+
+          <!-- Image 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imageModal"
+              data-image="img/hero3.webp"
+            >
+              <img
+                src="img/hero3.webp"
+                class="img-fluid w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+
+          <!-- Image 4 -->
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imageModal"
+              data-image="img/hero4.webp"
+            >
+              <img
+                src="img/hero4.webp"
+                class="img-fluid w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+
+          <!-- Image 5 -->
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imageModal"
+              data-image="img/project1.webp"
+            >
+              <img
+                src="img/project1.webp"
+                class="img-fluid w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+
+          <!-- Image 6 -->
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imageModal"
+              data-image="img/project2.webp"
+            >
+              <img
+                src="img/project2.webp"
+                class="img-fluid w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE MODAL -->
+    <div
+      class="modal fade"
+      id="imageModal"
+      tabindex="-1"
+      data-bs-backdrop="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content bg-transparent border-0">
+          <!-- Close Button -->
+          <button
+            type="button"
+            class="btn-close btn-close-white position-absolute top-0 end-0 m-3"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+            style="z-index: 1056; font-size: 1.5rem"
+          ></button>
+
+          <!-- Cross Button -->
+          <button
+            type="button"
+            class="position-absolute top-0 end-0 m-3 bg-transparent border-0 text-white"
+            data-bs-dismiss="modal"
+            style="z-index: 10001; font-size: 2rem; line-height: 1"
+          >
+            &times;
+          </button>
+
+          <!-- Previous Button -->
+          <button
+            type="button"
+            id="prevBtn"
+            class="position-absolute top-50 start-0 translate-middle-y ms-3 btn btn-dark btn-lg rounded-circle"
+            style="z-index: 1056; width: 50px; height: 50px"
+          >
+            <i class="fas fa-chevron-left"></i>
+          </button>
+
+          <!-- Next Button -->
+          <button
+            type="button"
+            id="nextBtn"
+            class="position-absolute top-50 end-0 translate-middle-y me-3 btn btn-dark btn-lg rounded-circle"
+            style="z-index: 1056; width: 50px; height: 50px"
+          >
+            <i class="fas fa-chevron-right"></i>
+          </button>
+
+          <!-- Image -->
+          <div class="modal-body p-0 text-center" style="margin-top: 60px">
+            <img
+              id="modalImage"
+              src=""
+              class="img-fluid rounded-4 shadow-lg"
+              style="max-height: 85vh; object-fit: contain"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="container-xxl py-5"
+      style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%)"
+    >
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h3 class="mb-4">Ready to Book Your Pre-Wedding Shoot?</h3>
+            <p class="text-muted mb-4">
+              Let's create beautiful memories before your special day.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+              <a
+                href="contact.html"
+                class="btn btn-primary btn-lg px-5 py-3 rounded-pill"
+              >
+                <i class="fas fa-phone me-2"></i>Book Now
+              </a>
+              <a
+                href="https://wa.me/919834174353"
+                target="_blank"
+                class="btn btn-success btn-lg px-5 py-3 rounded-pill"
+              >
+                <i class="fab fa-whatsapp me-2"></i>WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="container-fluid footer position-relative bg-dark text-white-50 mt-2 py-2 px-4 px-lg-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="row g-5 py-5">
+        <div class="col-lg-6 pe-lg-5">
+          <a href="index.html" class="navbar-brand">
+            <h1 class="display-5 text-primary">WedClicks</h1>
+          </a>
+          <p>
+            At WedClicks Photography, every click reflects love, elegance, and
+            authenticity. We preserve your special moments with artistic vision
+            and heartfelt storytelling.
+          </p>
+          <p><i class="fa fa-map-marker-alt me-2"></i>Amravati</p>
+          <p><i class="fa fa-phone-alt me-2"></i>+91 9834174353</p>
+          <p><i class="fa fa-envelope me-2"></i>sanchitpardhekar@gmail.com</p>
+          <div class="d-flex justify-content-start mt-4">
+            <a
+              class="btn btn-square btn-outline-primary rounded-circle me-2"
+              href="#"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              class="btn btn-square btn-outline-primary rounded-circle me-2"
+              href="#"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              class="btn btn-square btn-outline-primary rounded-circle me-2"
+              href="https://www.instagram.com/wedclicks_by_sanchitpardhekar?igsh=MWNlaWN6b3dveXdlNg=="
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="col-lg-6 ps-lg-5">
+          <div class="row g-4">
+            <!-- Quick Links -->
+            <div class="col-sm-4">
+              <h4 class="text-light mb-4">Quick Links</h4>
+              <a class="btn btn-link" href="">About Us</a>
+              <a class="btn btn-link" href="">Contact Us</a>
+              <a class="btn btn-link" href="">Our Services</a>
+              <a class="btn btn-link" href="">Terms & Condition</a>
+              <a class="btn btn-link" href="">Support</a>
+            </div>
+            <!-- Photography Links -->
+            <div class="col-sm-4">
+              <h4 class="text-light mb-4">Photography</h4>
+              <a class="btn btn-link" href="">All Photography</a>
+              <a class="btn btn-link" href="">Wedding Photography</a>
+              <a class="btn btn-link" href="">Pre-Wedding Shoots</a>
+              <a class="btn btn-link" href="">Portrait Photography</a>
+              <a class="btn btn-link" href="">Event Photography</a>
+            </div>
+
+            <!-- Map -->
+            <div class="col-sm-4">
+              <h4 class="text-light mb-4">Our Location</h4>
+              <div
+                class="map-container"
+                style="border-radius: 10px; overflow: hidden"
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3722.53495258801!2d77.75900057477671!3d20.93338379092365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd6bc2fead3b9af%3A0xddf1e07188abee01!2sAmravati%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  width="100%"
+                  height="180"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a
+      href="#"
+      class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <style>
+      .gallery-item {
+        overflow: hidden;
+        border-radius: 16px;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-item img {
+        transition: transform 0.4s ease;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.15);
+      }
+
+      .gallery-item:hover {
+        transform: translateY(-6px);
+      }
+
+      /* Modal animation */
+      .modal-content img {
+        animation: zoomIn 0.3s ease;
+      }
+
+      @keyframes zoomIn {
+        from {
+          transform: scale(0.9);
+          opacity: 0;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+    </style>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const modalImage = document.getElementById("modalImage");
+        const imageModal = document.getElementById("imageModal");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        const images = [
+          "img/hero1.webp",
+          "img/hero2.webp",
+          "img/hero3.webp",
+          "img/hero4.webp",
+          "img/project1.webp",
+          "img/project2.webp",
+        ];
+        let currentIndex = 0;
+
+        imageModal.addEventListener("show.bs.modal", function (event) {
+          const trigger = event.relatedTarget;
+          const imageSrc = trigger.getAttribute("data-image");
+          currentIndex = images.indexOf(imageSrc);
+          modalImage.src = imageSrc;
+        });
+
+        imageModal.addEventListener("hidden.bs.modal", () => {
+          modalImage.src = "";
+        });
+
+        // Click outside to close
+        imageModal.addEventListener("click", (e) => {
+          if (e.target === imageModal) {
+            bootstrap.Modal.getInstance(imageModal).hide();
+          }
+        });
+
+        // Navigation buttons
+        prevBtn.addEventListener("click", () => {
+          currentIndex =
+            currentIndex > 0 ? currentIndex - 1 : images.length - 1;
+          modalImage.src = images[currentIndex];
+        });
+
+        nextBtn.addEventListener("click", () => {
+          currentIndex =
+            currentIndex < images.length - 1 ? currentIndex + 1 : 0;
+          modalImage.src = images[currentIndex];
+        });
+      });
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

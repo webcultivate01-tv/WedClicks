@@ -41,7 +41,7 @@
 
 
     <!-- Navbar Start -->
-<nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+<nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5" style="z-index: 9999; opacity: 1 !important; visibility: visible !important;">
     <!-- Brand on the left -->
     <a href="index.html" class="navbar-brand">
         <h1 class="text-primary m-0">WedClicks</h1>
@@ -55,9 +55,9 @@
     <!-- Navbar items on the right -->
     <div class="collapse navbar-collapse justify-content-end" id="navbarCollapse">
         <div class="navbar-nav">
-            <a href="index.html" class="nav-item nav-link active">Home</a>
+            <a href="index.html" class="nav-item nav-link">Home</a>
             <a href="about.html" class="nav-item nav-link">About</a>
-            <a href="service.html" class="nav-item nav-link">Services</a>
+            <a href="service.html" class="nav-item nav-link active">Services</a>
             <a href="project.html" class="nav-item nav-link">Gallery</a>
             <a href="contact.html" class="nav-item nav-link">Contact</a>
         </div>
@@ -66,139 +66,395 @@
     <!-- Navbar End -->
 
 
-    <!-- Header Start -->
-<div class="container-fluid hero-header bg-light py-5 mb-5">
-    <div class="container py-5">
-        <div class="row g-5 align-items-center">
-            
-            <!-- Left Text Only -->
-            <div class="col-lg-6">
-                <h1 class="display-4 mb-3 animated slideInDown">Our Services</h1>
-                <p class="lead animated slideInDown">
-                    We provide professional photography services that capture your precious moments.
-                </p>
-                <a href="#" class="btn btn-primary mt-3">Read More</a>
-            </div>
-
-            <!-- Right Images -->
-            <div class="col-lg-6 animated fadeIn">
-                <div class="row g-3">
-                    <div class="col-6 text-end">
-                        <img class="img-fluid bg-white p-3 w-100" src="img/hero1.webp" alt="">
-                    </div>
-                    <div class="col-6">
-                        <img class="img-fluid bg-white p-3 w-100" src="img/hero2.webp" alt="">
+    <!-- Modern Services Hero Start -->
+    <div class="position-relative overflow-hidden" style="width: 100vw; margin-left: calc(-50vw + 50%);">
+        <div class="hero-slide position-relative" style="background-image: url('img/service1.webp'); background-size: cover; background-position: center; height: 80vh; width: 100%;">
+            <div class="position-absolute w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.5) 100%);"></div>
+            <div class="container position-relative h-100 d-flex align-items-center" style="z-index: 2;">
+                <div class="row w-100 justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <div class="d-inline-flex align-items-center bg-white bg-opacity-10 rounded-pill px-4 py-2 mb-4">
+                            <i class="fas fa-camera text-black me-2"></i>
+                            <span class="text-black text-uppercase fw-bold small">Our Services</span>
+                        </div>
+                        <h1 class="display-2 text-white mb-4 animated slideInDown">Professional <span style="color: #ff6b35;">Photography</span> Services</h1>
+                        <p class="fs-4 text-white mb-5 animated slideInDown">From weddings to portraits, we capture life's most precious moments with artistic vision and professional excellence.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="#services" class="btn btn-primary btn-lg px-5 py-3 rounded-pill">
+                                <i class="fas fa-arrow-down me-2"></i>Explore Services
+                            </a>
+                            <a href="#packages" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill">
+                                <i class="fas fa-tag me-2"></i>View Packages
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
-
         </div>
     </div>
-</div>
-
-    <!-- Header End -->
+    <!-- Modern Services Hero End -->
 
 
-    <!-- Service Start -->
-    <div class="container-xxl py-5">
+    <!-- Modern Services Section Start -->
+    <div class="container-xxl py-5" id="services">
         <div class="container">
-            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
-                <p class="text-primary text-uppercase mb-2">Our Services</p>
-                <h1 class="display-6 mb-4">We Provide Best Professional Services</h1>
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <div class="d-inline-flex align-items-center bg-light rounded-pill px-4 py-2 mb-3">
+                    <i class="fas fa-camera text-primary me-2"></i>
+                    <span class="text-primary text-uppercase fw-bold small">What We Offer</span>
+                </div>
+                <h2 class="display-5 fw-bold mb-4">Our <span class="text-primary">Photography</span> Services</h2>
+                <p class="text-muted">We specialize in capturing life's most important moments with creativity, professionalism, and attention to detail.</p>
             </div>
-            <div class="row g-3">
-                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item d-flex flex-column bg-light p-3 pb-0">
-                        <div class="position-relative">
-                            <img class="img-fluid" src="img/service1.webp" alt="">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-card bg-white rounded-4 shadow-lg h-100 overflow-hidden position-relative">
+                        <div class="service-img position-relative">
+                            <img class="img-fluid w-100" src="img/service1.webp" alt="Wedding Photography" style="height: 250px; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.3); opacity: 0; transition: all 0.3s ease;"></div>
                         </div>
-                        <div class="text-center p-4">
-                            <h4>Weddings</h4>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 pt-lg-5 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item d-flex flex-column bg-light p-3 pb-0">
-                        <div class="position-relative">
-                            <img class="img-fluid" src="img/service2.webp" alt="">
-                        </div>
-                        <div class="text-center p-4">
-                            <h4>Portraits</h4>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item d-flex flex-column bg-light p-3 pb-0">
-                        <div class="position-relative">
-                            <img class="img-fluid" src="img/service3.webp" alt="">
-                        </div>
-                        <div class="text-center p-4">
-                            <h4>Fashion</h4>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-2 me-3">
+                                    <i class="fas fa-heart text-white"></i>
+                                </div>
+                                <h4 class="mb-0">Wedding Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Capture your special day with romantic, timeless wedding photography that tells your unique love story.</p>
+                            <div class="text-center">
+                                <a href="wedding-photography.html" class="btn btn-outline-primary rounded-pill px-4">View Gallery</a>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6 pt-lg-5 wow fadeInUp" data-wow-delay="0.7s">
-                    <div class="service-item d-flex flex-column bg-light p-3 pb-0">
-                        <div class="position-relative">
-                            <img class="img-fluid" src="img/service4.webp" alt="">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-card bg-white rounded-4 shadow-lg h-100 overflow-hidden position-relative">
+                        <div class="service-img position-relative">
+                            <img class="img-fluid w-100" src="img/service2.webp" alt="Portrait Photography" style="height: 250px; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.3); opacity: 0; transition: all 0.3s ease;"></div>
                         </div>
-                        <div class="text-center p-4">
-                            <h4>Editorial</h4>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-2 me-3">
+                                    <i class="fas fa-user text-white"></i>
+                                </div>
+                                <h4 class="mb-0">Portrait Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Professional portrait sessions that capture your personality and create stunning, memorable images.</p>
+                            <div class="text-center">
+                                <a href="portrait-photography.html" class="btn btn-outline-primary rounded-pill px-4">View Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-card bg-white rounded-4 shadow-lg h-100 overflow-hidden position-relative">
+                        <div class="service-img position-relative">
+                            <img class="img-fluid w-100" src="img/service3.webp" alt="Fashion Photography" style="height: 250px; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.3); opacity: 0; transition: all 0.3s ease;"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-2 me-3">
+                                    <i class="fas fa-tshirt text-white"></i>
+                                </div>
+                                <h4 class="mb-0">Fashion Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Creative fashion shoots that showcase style, elegance, and artistic vision for models and brands.</p>
+                            <div class="text-center">
+                                <a href="fashion-photography.html" class="btn btn-outline-primary rounded-pill px-4">View Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-card bg-white rounded-4 shadow-lg h-100 overflow-hidden position-relative">
+                        <div class="service-img position-relative">
+                            <img class="img-fluid w-100" src="img/service4.webp" alt="Pre-Wedding Photography" style="height: 250px; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.3); opacity: 0; transition: all 0.3s ease;"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-2 me-3">
+                                    <i class="fas fa-camera text-white"></i>
+                                </div>
+                                <h4 class="mb-0">Pre-Wedding Shoots</h4>
+                            </div>
+                            <p class="text-muted mb-4">Romantic pre-wedding sessions that capture your love story in beautiful, intimate moments.</p>
+                            <div class="text-center">
+                                <a href="pre-wedding-shoots.html" class="btn btn-outline-primary rounded-pill px-4">View Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-card bg-white rounded-4 shadow-lg h-100 overflow-hidden position-relative">
+                        <div class="service-img position-relative">
+                            <img class="img-fluid w-100" src="img/hero1.webp" alt="Event Photography" style="height: 250px; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.3); opacity: 0; transition: all 0.3s ease;"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-2 me-3">
+                                    <i class="fas fa-calendar text-white"></i>
+                                </div>
+                                <h4 class="mb-0">Event Photography</h4>
+                            </div>
+                            <p class="text-muted mb-4">Professional coverage of corporate events, parties, and special occasions with attention to detail.</p>
+                            <div class="text-center">
+                                <a href="event-photography.html" class="btn btn-outline-primary rounded-pill px-4">View Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-card bg-white rounded-4 shadow-lg h-100 overflow-hidden position-relative">
+                        <div class="service-img position-relative">
+                            <img class="img-fluid w-100" src="img/hero2.webp" alt="Maternity Photography" style="height: 250px; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0,0,0,0.3); opacity: 0; transition: all 0.3s ease;"></div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-2 me-3">
+                                    <i class="fas fa-baby text-white"></i>
+                                </div>
+                                <h4 class="mb-0">Maternity & Newborn</h4>
+                            </div>
+                            <p class="text-muted mb-4">Gentle, beautiful photography celebrating the miracle of new life and precious family moments.</p>
+                            <div class="text-center">
+                                <a href="maternity-newborn.html" class="btn btn-outline-primary rounded-pill px-4">View Gallery</a>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <!-- Service End -->
+    <!-- Modern Services Section End -->
 
-
-    <!-- Testimonial Start -->
-<div class="container-xxl py-5">
-    <div class="container">
-        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
-            <p class="text-primary text-uppercase mb-2">Client's Review</p>
-            <h1 class="display-6 mb-0">More Than 50+ Customers Trusted Us</h1>
-        </div>
-        <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
-
-            <div class="testimonial-item bg-white p-4 text-center">
-                <div class="d-flex align-items-center justify-content-center mb-4">
-                    <i class="bi bi-person-circle display-4 text-primary"></i>
+       <!-- Modern Packages Section Start -->
+    <div class="container-xxl py-5" id="packages" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <div class="d-inline-flex align-items-center bg-white rounded-pill px-4 py-2 mb-3 shadow-sm">
+                    <i class="fas fa-tag text-primary me-2"></i>
+                    <span class="text-primary text-uppercase fw-bold small">Pricing Plans</span>
                 </div>
-                <h5 class="mb-2">Tejas Mehar</h5>
-                <p class="mb-0">“WedClicks Photography captured our wedding moments beautifully. Every frame reflects emotion and creativity. Highly recommended!”</p>
+                <h2 class="display-5 fw-bold mb-4">Choose Your Perfect <span class="text-primary">Package</span></h2>
+                <p class="text-muted">Flexible pricing options designed to meet your photography needs and budget requirements.</p>
             </div>
-
-            <div class="testimonial-item bg-white p-4 text-center">
-                <div class="d-flex align-items-center justify-content-center mb-4">
-                    <i class="bi bi-person-circle display-4 text-primary"></i>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="package-card bg-white rounded-4 shadow-lg h-100 p-5 position-relative">
+                        <div class="text-center mb-4">
+                            <div class="bg-light rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="fas fa-camera text-primary" style="font-size: 2rem;"></i>
+                            </div>
+                            <h3 class="mb-2">Basic Package</h3>
+                            <p class="text-muted mb-4">Perfect for small events and intimate sessions</p>
+                            <div class="price mb-4">
+                                <span class="display-4 text-primary fw-bold">₹15,000</span>
+                                <span class="text-muted">/session</span>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled mb-4">
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>2-3 Hours Coverage</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>50+ Edited Photos</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Online Gallery</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Basic Retouching</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-times text-muted me-2"></i>
+                                <span class="text-muted">Print Package</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-primary w-100 rounded-pill py-3">Get Started</a>
+                    </div>
                 </div>
-                <h5 class="mb-2">Sneha Sharma</h5>
-                <p class="mb-0">“Amazing photography experience! The team made us feel comfortable and captured moments we will cherish forever.”</p>
-            </div>
-
-            <div class="testimonial-item bg-white p-4 text-center">
-                <div class="d-flex align-items-center justify-content-center mb-4">
-                    <i class="bi bi-person-circle display-4 text-primary"></i>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="package-card bg-white rounded-4 shadow-lg h-100 p-5 position-relative border border-primary">
+                        <div class="position-absolute top-0 start-50 translate-middle">
+                            <span class="badge bg-primary px-3 py-2 rounded-pill">Most Popular</span>
+                        </div>
+                        <div class="text-center mb-4 mt-3">
+                            <div class="bg-primary rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="fas fa-star text-white" style="font-size: 2rem;"></i>
+                            </div>
+                            <h3 class="mb-2">Premium Package</h3>
+                            <p class="text-muted mb-4">Ideal for weddings and special occasions</p>
+                            <div class="price mb-4">
+                                <span class="display-4 text-primary fw-bold">₹35,000</span>
+                                <span class="text-muted">/event</span>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled mb-4">
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>6-8 Hours Coverage</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>200+ Edited Photos</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Online Gallery + USB</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Professional Retouching</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Print Package Included</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary w-100 rounded-pill py-3">Choose Premium</a>
+                    </div>
                 </div>
-                <h5 class="mb-2">Rohit Patil</h5>
-                <p class="mb-0">“Professional, creative, and punctual! The photos exceeded our expectations and made our special day unforgettable.”</p>
-            </div>
-
-            <div class="testimonial-item bg-white p-4 text-center">
-                <div class="d-flex align-items-center justify-content-center mb-4">
-                    <i class="bi bi-person-circle display-4 text-primary"></i>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="package-card bg-white rounded-4 shadow-lg h-100 p-5 position-relative">
+                        <div class="text-center mb-4">
+                            <div class="bg-light rounded-circle p-3 d-inline-flex mb-3">
+                                <i class="fas fa-crown text-primary" style="font-size: 2rem;"></i>
+                            </div>
+                            <h3 class="mb-2">Luxury Package</h3>
+                            <p class="text-muted mb-4">Complete coverage for grand celebrations</p>
+                            <div class="price mb-4">
+                                <span class="display-4 text-primary fw-bold">₹55,000</span>
+                                <span class="text-muted">/event</span>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled mb-4">
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Full Day Coverage</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>500+ Edited Photos</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Premium Album + USB</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Advanced Retouching</span>
+                            </li>
+                            <li class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check text-primary me-2"></i>
+                                <span>Video Highlights Included</span>
+                            </li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-primary w-100 rounded-pill py-3">Go Luxury</a>
+                    </div>
                 </div>
-                <h5 class="mb-2">Pooja Deshmukh</h5>
-                <p class="mb-0">“The team at WedClicks Photography captured every candid moment perfectly. Their work truly speaks for itself.”</p>
             </div>
-
         </div>
     </div>
-</div>
+    <!-- Modern Packages Section End -->
 
-    <!-- Testimonial End -->
+    <!-- Modern Animated CTA Section Start -->
+    <div class="position-relative overflow-hidden" style="width: 100vw; margin-left: calc(-50vw + 50%);">
+        <div class="cta-section position-relative" style="background-image: url('img/hero1.webp'); background-size: cover; background-position: center; background-attachment: fixed; height: 60vh; width: 100%;">
+            <div class="position-absolute w-100 h-100" style="background: rgba(0,0,0,0.4);"></div>
+            <div class="container position-relative h-100 d-flex align-items-center" style="z-index: 2;">
+                <div class="row w-100 justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <div class="cta-content">
+                            <div class="d-inline-flex align-items-center bg-white bg-opacity-20 rounded-pill px-4 py-2 mb-4">
+                                <i class="fas fa-camera text-black me-2"></i>
+                                <span class="text-black text-uppercase fw-bold small">Ready to Book?</span>
+                            </div>
+                            <h2 class="display-4 text-white mb-4 fw-bold">Let's Capture Your <span style="color: #fff3cd;">Perfect Moments</span></h2>
+                            <p class="fs-5 text-white mb-5">Contact us today to discuss your photography needs and create memories that will last a lifetime.</p>
+                            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                                <a href="contact.html" class="btn btn-light btn-lg px-5 py-3 rounded-pill cta-btn">
+                                    <i class="fas fa-phone me-2"></i>Book Now
+                                </a>
+                                <a href="project.html" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill cta-btn">
+                                    <i class="fas fa-images me-2"></i>View Portfolio
+                                </a>
+                                <a href="https://wa.me/919834174353" target="_blank" class="btn btn-success btn-lg px-5 py-3 rounded-pill cta-btn">
+                                    <i class="fab fa-whatsapp me-2"></i>WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modern Animated CTA Section End -->
+
+    <style>
+    .cta-btn {
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .cta-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    
+    .cta-btn::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+        transition: left 0.5s;
+    }
+    
+    .cta-btn:hover::before {
+        left: 100%;
+    }
+    
+    .cta-content {
+        animation: fadeInUp 1s ease-out;
+    }
+    
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    </style>
+
+    <style>
+    .service-card:hover .service-img > div {
+        opacity: 1 !important;
+    }
+    .service-card {
+        transition: transform 0.3s ease;
+    }
+    .service-card:hover {
+        transform: translateY(-10px);
+    }
+    </style>
+
+
 
 
     <!-- Footer Start -->
@@ -301,3 +557,5 @@
 </body>
 
 </html>
+
+ 
